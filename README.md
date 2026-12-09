@@ -11,7 +11,7 @@
 | 프로젝트 | 주요 경험 |
 |---|---|
 | [뉴스 기반 주가 예측](https://github.com/inwoo-01/Capstone) | KcBERT·FinBERT 기반 다국어 감성 분석, Sliding Window, 일별 감성 특성 구축, LSTM 예측 실험 |
-| 해봤음청년 | AI 회사어 학습 시뮬레이션의 AI 개발 담당 — NPC 대화, 업무 맥락 기반 상담, 응답·근거 검증 및 Django 연동 |
+| [해봤음청년](https://github.com/inwoo-01/tried-it-youth) | AI 회사어 학습 시뮬레이션의 AI 개발 담당 — NPC 대화, 업무 맥락 기반 상담, 응답·근거 검증 및 Django 연동 |
 
 ## Technical Experience
 
